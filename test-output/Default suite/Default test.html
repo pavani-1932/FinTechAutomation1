@@ -1,0 +1,155 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>5/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Nov 06 13:04:11 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>45 seconds (45443 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='parabankAutomation.tests.NavigationUITest.verifyNavigationAndUI()'><b>verifyNavigationAndUI</b><br>Test class: parabankAutomation.tests.NavigationUITest<br>Parameters: TC04, Verify consistent font and alignment across pages, pavani212@gmail.com, Kalyan@123, Navigate across multiple pages and verify font-family, size and text alignment, Uniform font style, size and spacing maintained<br/>
+<a href="#Output-723310524" onClick='toggleBox("Output-723310524", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-723310524" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-723310524">
+====================================================<br/>
+Executing Test Case: TC04 - Verify consistent font and alignment across pages<br/>
+User: pavani212@gmail.com<br/>
+✅ All major navigation links loaded correctly.<br/>
+</div>
+</td>
+<td></td>
+<td>6</td>
+<td>parabankAutomation.tests.NavigationUITest@49438269</td></tr>
+<tr>
+<td title='parabankAutomation.tests.NavigationUITest.verifyNavigationAndUI()'><b>verifyNavigationAndUI</b><br>Test class: parabankAutomation.tests.NavigationUITest<br>Parameters: TC05, Validate alert boxes and popup messages, pavani212@gmail.com, Kalyan@123, Trigger any page action that generates alerts (like incomplete form submission), Alert or popup displays correct content and style<br/>
+<a href="#Output-2014777783" onClick='toggleBox("Output-2014777783", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2014777783" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2014777783">
+====================================================<br/>
+Executing Test Case: TC05 - Validate alert boxes and popup messages<br/>
+User: pavani212@gmail.com<br/>
+⚠️ No alert popup triggered in ParaBank. Marking as soft pass.<br/>
+</div>
+</td>
+<td></td>
+<td>6</td>
+<td>parabankAutomation.tests.NavigationUITest@49438269</td></tr>
+<tr>
+<td title='parabankAutomation.tests.NavigationUITest.verifyNavigationAndUI()'><b>verifyNavigationAndUI</b><br>Test class: parabankAutomation.tests.NavigationUITest<br>Parameters: TC01, Navigate through Home, Accounts, Transfer, Loan, Contact pages, pavani212@gmail.com, Kalyan@123, Click on top navigation links (Home, Accounts Overview, Transfer Funds, Request Loan, Contact Us), Each page loads correctly with respective header text<br/>
+<a href="#Output-1681434622" onClick='toggleBox("Output-1681434622", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1681434622" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1681434622">
+====================================================<br/>
+Executing Test Case: TC01 - Navigate through Home, Accounts, Transfer, Loan, Contact pages<br/>
+User: pavani212@gmail.com<br/>
+⚠️ Undefined test action: Click on top navigation links (Home, Accounts Overview, Transfer Funds, Request Loan, Contact Us)<br/>
+</div>
+</td>
+<td></td>
+<td>2</td>
+<td>parabankAutomation.tests.NavigationUITest@49438269</td></tr>
+<tr>
+<td title='parabankAutomation.tests.NavigationUITest.verifyNavigationAndUI()'><b>verifyNavigationAndUI</b><br>Test class: parabankAutomation.tests.NavigationUITest<br>Parameters: TC02, Verify logo link redirects to Home page, pavani212@gmail.com, Kalyan@123, Click on ParaBank logo, Redirects to Home page (welcome banner visible)<br/>
+<a href="#Output-853887645" onClick='toggleBox("Output-853887645", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-853887645" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-853887645">
+====================================================<br/>
+Executing Test Case: TC02 - Verify logo link redirects to Home page<br/>
+User: pavani212@gmail.com<br/>
+✅ Logo redirects correctly to the Home page.<br/>
+</div>
+</td>
+<td></td>
+<td>4</td>
+<td>parabankAutomation.tests.NavigationUITest@49438269</td></tr>
+<tr>
+<td title='parabankAutomation.tests.NavigationUITest.verifyNavigationAndUI()'><b>verifyNavigationAndUI</b><br>Test class: parabankAutomation.tests.NavigationUITest<br>Parameters: TC03, Validate visibility and clickability of all buttons, pavani212@gmail.com, Kalyan@123, Check buttons like “Log In”, “Transfer”, “Apply Now”, “Send to Customer Care”, All buttons are visible, enabled and clickable<br/>
+<a href="#Output-263382013" onClick='toggleBox("Output-263382013", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-263382013" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-263382013">
+====================================================<br/>
+Executing Test Case: TC03 - Validate visibility and clickability of all buttons<br/>
+User: pavani212@gmail.com<br/>
+✅ All main buttons ('Transfer', 'Apply Now', 'Send to Customer Care') are visible & clickable.<br/>
+</div>
+</td>
+<td></td>
+<td>5</td>
+<td>parabankAutomation.tests.NavigationUITest@49438269</td></tr>
+</table><p>
+</body>
+</html>

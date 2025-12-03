@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ParaBankAutomation Full Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Login Functionality Tests(failed)">
+    <classes>
+      <class name="parabankAutomation.tests.LoginTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="verifyLogin" invocation-numbers="0 1 2 3 4 6"/>
+        </methods>
+      </class> <!-- parabankAutomation.tests.LoginTest -->
+    </classes>
+  </test> <!-- Login Functionality Tests(failed) -->
+  <test thread-count="5" name="Account Functionality Tests(failed)">
+    <classes>
+      <class name="parabankAutomation.tests.AccountFunctionalityTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyAccountFeatures" invocation-numbers="0 1 2 3 4 5"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- parabankAutomation.tests.AccountFunctionalityTest -->
+    </classes>
+  </test> <!-- Account Functionality Tests(failed) -->
+  <test thread-count="5" name="Funds Transfer Tests(failed)">
+    <classes>
+      <class name="parabankAutomation.tests.FundTransferTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyFundTransfer" invocation-numbers="0 1 2 3 4 5"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- parabankAutomation.tests.FundTransferTest -->
+    </classes>
+  </test> <!-- Funds Transfer Tests(failed) -->
+  <test thread-count="5" name="Loan Request Tests(failed)">
+    <classes>
+      <class name="parabankAutomation.tests.LoanRequestTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyLoanRequest" invocation-numbers="0 1 2 3"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- parabankAutomation.tests.LoanRequestTest -->
+    </classes>
+  </test> <!-- Loan Request Tests(failed) -->
+  <test thread-count="5" name="NavigationandUI Validation Tests(failed)">
+    <classes>
+      <class name="parabankAutomation.tests.NavigationUITest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyNavigationAndUI" invocation-numbers="1 2 3"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- parabankAutomation.tests.NavigationUITest -->
+    </classes>
+  </test> <!-- NavigationandUI Validation Tests(failed) -->
+</suite> <!-- Failed suite [ParaBankAutomation Full Suite] -->

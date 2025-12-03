@@ -1,0 +1,58 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBankAutomation Full Suite" verbose="1" parallel="false">
+
+    <!-- ========================================================= -->
+    <!--  MODULE 1: Login Functionality                          -->
+    <!-- ========================================================= -->
+    <test name="Login Functionality Tests">
+        <classes>
+            <class name="parabankAutomation.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ========================================================= -->
+    <!--  MODULE 2: Account Functionality                        -->
+    <!-- ========================================================= -->
+    <test name="Account Functionality Tests">
+        <classes>
+            <class name="parabankAutomation.tests.AccountFunctionalityTest"/>
+        </classes>
+    </test>
+
+    <!-- ========================================================= -->
+    <!--  MODULE 3: Funds Transfer                               -->
+    <!-- ========================================================= -->
+    <test name="Funds Transfer Tests">
+        <classes>
+            <class name="parabankAutomation.tests.FundTransferTest"/>
+        </classes>
+    </test>
+
+    <!-- ========================================================= -->
+    <!--  MODULE 4: Loan Request                                 -->
+    <!-- ========================================================= -->
+    <test name="Loan Request Tests">
+        <classes>
+            <class name="parabankAutomation.tests.LoanRequestTest"/>
+        </classes>
+    </test>
+
+    <!-- ========================================================= -->
+    <!--  MODULE 5: Customer Support                             -->
+    <!-- ========================================================= -->
+    <test name="Customer Support Tests">
+        <classes>
+            <class name="parabankAutomation.tests.CustomerSupportTest"/>
+        </classes>
+    </test>
+
+    <!-- ========================================================= -->
+    <!-- MODULE 6: Navigation & UI Tests                        -->
+    <!-- ========================================================= -->
+    <test name="NavigationandUI Validation Tests">
+        <classes>
+            <class name="parabankAutomation.tests.NavigationUITest"/>
+        </classes>
+    </test>
+
+</suite>
